@@ -1,7 +1,7 @@
 # Onboard カスタムファイル 日本語キーボードレイアウト (OADG 109A Full Keyboard)
 
-<img width="1055" height="312" alt="Image" src="https://github.com/user-attachments/assets/a84fe190-90e9-4e02-a569-9b0af0655b25" />
-<img width="1055" height="312" alt="Image" src="https://github.com/user-attachments/assets/8e0d3c00-3446-4685-9cac-29f9fcd045f5" />
+![OADG109A_Full_Keyboard layout sample](https://github.com/user-attachments/assets/a84fe190-90e9-4e02-a569-9b0af0655b25)
+![OADG109A_Compact layout sample](https://github.com/user-attachments/assets/8e0d3c00-3446-4685-9cac-29f9fcd045f5)
 
 ## :: 概要 ::
 
@@ -11,9 +11,9 @@
 これは "Linux Mint 22.3 Zena" の `/usr/share/onboard/layouts/` ディレクトリにある `Full Keyboard*` 、および `Compact*` ファイルをコピーしてカスタマイズしたものです。
 それらと差分を取ることで、どこが改造されているのか調べることができます。
 
-```console:
-    ## e.g.:
-    $ diff layouts/OADG109A_Full_Keyboard.onboard /usr/share/onboard/layouts/Full\ Keyboard.onboard
+```shell
+## e.g.:
+$ diff layouts/OADG109A_Full_Keyboard.onboard /usr/share/onboard/layouts/Full\ Keyboard.onboard
 ```
 
 日本語環境がセットアップされた Linux デスクトップ環境が必要になります。
@@ -27,18 +27,18 @@
 `layouts` ディレクトリが作られますので、それを Onboard が解釈できる XDG 準拠のディレクトリへ置くだけです。
 以下のコマンドでユーザーのホーム・ディレクトリにインストールできます:
 
-```console:
-    $ git clone https://github.com/9hnder/onboard-layout-jp.git
-    $ mkdir -p ~/.local/share/onboard
-    $ cp -r onboard-layout-jp/layouts  ~/.local/share/onboard/
+```shell
+$ git clone https://github.com/9hnder/onboard-layout-jp.git
+$ mkdir -p ~/.local/share/onboard
+$ cp -r onboard-layout-jp/layouts  ~/.local/share/onboard/
 ```
 
 `themes` ディレクトリについてはデザインのみですので、お好みでどうぞ。
 その場合 `fonts-migmix` フォントパッケージが必要です。もしくは `Nightshade.theme` を適切なフォントに書き換えてください。
 フォントによってはグリフ バックスラッシュ `\` が 円記号 `¥` で表示されたりしますので、明確にそれらが区別できる `MigMix 1M`, `Migu 1M`, `Migu 1C`, `Source Code Pro` などのソースコード用フォントの使用をおすすめします。
 
-⚠️ 警告 ⚠️  
-もし、 `key_defs.xml` を既に改造してある場合は手動でマージしてください。
+> [!WARNING]
+> もし、 `key_defs.xml` を既に改造してある場合は手動でマージしてください。
 
 ### >> 非開発者向け
 
@@ -54,11 +54,11 @@
 
 CLI で試す場合は:
 
-```console:
-    $ pkill onboard
-    $ onboard-settings
-    -- (レイアウトに "OADG109A_Full_Keyboard" を設定する。または onboard -l を使ってください) --
-    $ onboard &
+```shell
+$ pkill onboard
+$ onboard-settings
+## -- レイアウトに "OADG109A_Full_Keyboard" を設定する。または onboard -l を使ってください --
+$ onboard &
 ```
 
 
@@ -118,7 +118,7 @@ neofetch コマンドの結果になります。
 
 [\[Linux Mint\] Onboard のレイアウトを OADG109 日本語キーボードに対応させる #Keyboard - Qiita](https://qiita.com/9hnder/items/ec6efda6a59bcd5b1c1d)
 
-**Sorry, dear foreign friends! Only Japanese articles. DW.**
+**Sorry, dear foreign friends! Only Japanese articles. DGMW.**
 
 
 ## :: 謝辞 ::

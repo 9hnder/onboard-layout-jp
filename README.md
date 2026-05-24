@@ -1,6 +1,6 @@
 # Onboard custom files of Japanese keyboard layout (OADG 109A Full-size Keyboard)
 
-<img width="2400" height="600" alt="Image" src="https://github.com/user-attachments/assets/b39c2cb6-a4eb-4861-a3f4-fddee9fb2eb0" />
+![OADG109A_Full_Keyboard layout description](https://github.com/user-attachments/assets/b39c2cb6-a4eb-4861-a3f4-fddee9fb2eb0)
 
 ## :: Description ::
 
@@ -10,9 +10,9 @@ It replicates the layouts of a Japanese keyboard (compliant with OADG109A/JIS X 
 This file was created by copy & customizing the "Linux Mint 22.3 Zena"'s `Full Keyboard*` and `Compact*` files in `/usr/share/onboard/layouts/` directory.
 You can check which parts have been modified by comparing the differences between these files.
 
-```console:
-    ## e.g.:
-    $ diff layouts/OADG109A_Full_Keyboard.onboard /usr/share/onboard/layouts/Full\ Keyboard.onboard
+```shell
+## e.g.:
+$ diff layouts/OADG109A_Full_Keyboard.onboard /usr/share/onboard/layouts/Full\ Keyboard.onboard
 ```
 
 You will need a Linux desktop environment with a Japanese environment setup. maybe.
@@ -26,18 +26,18 @@ Please clone this repository using the `git clone` command.
 This will create the `layouts` directory. Place it in an XDG compliant directory.
 You can install it in your home directory using the following commands:
 
-```console:
-    $ git clone https://github.com/9hnder/onboard-layout-jp.git
-    $ mkdir -p ~/.local/share/onboard
-    $ cp -r onboard-layout-jp/layouts  ~/.local/share/onboard/
+```shell
+$ git clone https://github.com/9hnder/onboard-layout-jp.git
+$ mkdir -p ~/.local/share/onboard
+$ cp -r onboard-layout-jp/layouts  ~/.local/share/onboard/
 ```
 
 The `themes` directory is optional. Use the design if you need it.
 Requires `fonts-migmix` package. Or please edit `Nightshade.theme` file to an appropriate font.
 Depending on the font, the glyph backslash `\` may be displayed as the JP yen sign `¥`, so we recommend using a source code fonts. e.g. `MigMix 1M`, `Migu 1M`, `Migu 1C`, `Source Code Pro` that can clearly distinguish between them.
 
-⚠️ WARNING ⚠️  
-If you have already modified `key_defs.xml`, please merge it manually.
+> [!WARNING]
+> If you have already modified `key_defs.xml`, please merge it manually.
 
 ### >> for Non-Developpers
 
@@ -53,11 +53,11 @@ Then, open the Onboard settings screen and select *[Layout] > [My Layouts] > [OA
 
 To try it from the CLI:
 
-```console:
-    $ pkill onboard
-    $ onboard-settings
-    -- (Set "OADG109A_Full_Keyboard" layout or Use onboard -l option) --
-    $ onboard &
+```shell
+$ pkill onboard
+$ onboard-settings
+## -- Set "OADG109A_Full_Keyboard" layout or Use onboard -l option. --
+$ onboard &
 ```
 
 Let's do this!
@@ -121,7 +121,7 @@ Related articles are published below.
 
 [\[Linux Mint\] Make Onboard layout compatible with OADG109 Japanese keyboard - Qiita](https://qiita.com/9hnder/items/ec6efda6a59bcd5b1c1d)
 
-**Sorry, dear foreign friends! Only Japanese articles. DW.**
+**Sorry, dear foreign friends! Only Japanese articles. DGMW.**
 
 
 ## :: Acknowledgments ::
