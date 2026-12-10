@@ -1,8 +1,9 @@
 <?xml version="1.0" ?>
-
+<!-- 9hnder: create: OADG109A Japanese Keyboard layout base on "Compact". -->
 <!--
 Copyright © 2013 Francesco Fumanti <francesco.fumanti@gmx.net>
 Copyright © 2011-2014 marmuta <marmvta@gmail.com>
+Copyright © 2026, 2026-2026 Ken Shirakawa <https://github.com/9hnder>Add japanese keys.
 
 This file is part of Onboard.
 
@@ -24,7 +25,7 @@ along with this program. If not, see <http://www.gnu.org/licenses/>.
     id="OADG109A_Compact"
     format="3.2"
     section="system"
-    summary="Medium size desktop keyboard (OADG109A/JIS X 4064)">
+    summary="Japanese Medium size desktop keyboard (OADG109A/JIS X 4064)">
 
     <include file='key_defs.xml'/>
 
@@ -62,7 +63,6 @@ along with this program. If not, see <http://www.gnu.org/licenses/>.
                         <key group="alphanumeric" id="AC11"/>
                         <key group="alphanumeric" id="AC10"/>
                         <key group="misc" id="TLDE" label="半/全"/>
-                        <key group="alphanumeric" id="LSGT"/>
                         <key group="alphanumeric" id="BKSL"/>
                         <key group="alphanumeric" id="AD10"/>
                         <key group="alphanumeric" id="AD11"/>
