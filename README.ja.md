@@ -1,12 +1,16 @@
 # Onboard カスタムファイル 日本語キーボードレイアウト (OADG 109A Full Keyboard)
 
 ![OADG109A_Full_Keyboard layout sample](https://github.com/user-attachments/assets/a84fe190-90e9-4e02-a569-9b0af0655b25)
-![OADG109A_Compact layout sample](https://github.com/user-attachments/assets/8e0d3c00-3446-4685-9cac-29f9fcd045f5)
+![OADG109A_Full_Keyboard_Kana layout sample](https://github.com/user-attachments/assets/7ff95db3-f72d-470a-8739-91ca926c0fa9)
+
+![OADG109A_Compact layout sample](https://github.com/user-attachments/assets/c2bce5d5-76f9-4048-b0b5-cbf2cb2d5385)
+![OADG109A_Compact_Kana layout sample](https://github.com/user-attachments/assets/2dc2c2f2-fd01-4756-af6a-08171cf8fc45)
 
 ## :: 概要 ::
 
 オンスクリーン・キーボード [Onboard](https://github.com/onboard-osk/onboard) のレイアウト定義カスタム・ファイルです。
 日本語キーボード(OADG109A / JIS X 4064 に準拠)のレイアウトを再現しています。
+かな表記付きの完全なものと、かな表記なしのもの 2種類があります。
 
 これは "Linux Mint 22.3 Zena" の `/usr/share/onboard/layouts/` ディレクトリにある `Full Keyboard*` 、および `Compact*` ファイルをコピーしてカスタマイズしたものです。
 それらと差分を取ることで、どこが改造されているのか調べることができます。
