@@ -6,6 +6,8 @@
 
 This is a custom layouts definition files for [Onboard](https://github.com/onboard-osk/onboard), the on-screen keyboard.
 It replicates the layouts of a Japanese keyboard (compliant with OADG109A/JIS X 4064).
+There are two types: one complete with kana notation and one without kana notation.
+created two types: a full-size keyboard and a compact keyboard.
 
 This file was created by copy & customizing the "Linux Mint 22.3 Zena"'s `Full Keyboard*` and `Compact*` files in `/usr/share/onboard/layouts/` directory.
 You can check which parts have been modified by comparing the differences between these files.
